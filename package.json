@@ -12,7 +12,7 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "dependencies": {
     "@openrouter/sdk": "^0.3.11",
     "@types/express": "^5.0.6",

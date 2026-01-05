@@ -2,12 +2,12 @@ import 'dotenv/config';
 import { OpenRouter } from '@openrouter/sdk';
 import express from 'express';
 import { Telegraf } from 'telegraf';
-import { sendPrompt } from './utils/send-prompt.util';
+import { sendPrompt } from './utils/send-prompt.util.js';
 import {
   addNameToHatePersonPrompt,
   leaveHatePersonPrompt,
   mathHatePrompt,
-} from './constants/prompts/math-hate.constant';
+} from './constants/prompts/math-hate.constant.js';
 
 const app = express();
 const bot = new Telegraf(process.env.BOT_API_TOKEN as string);

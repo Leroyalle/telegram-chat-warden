@@ -1,5 +1,5 @@
 import { OpenRouter } from '@openrouter/sdk';
-import { Prompt } from '../constants/prompts/math-hate.constant';
+import { Prompt } from '../constants/prompts/math-hate.constant.js';
 
 export async function sendPrompt(openrouter: OpenRouter, prompt: Prompt): Promise<string> {
   const response = await openrouter.chat.send({
