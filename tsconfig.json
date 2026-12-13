@@ -1,14 +1,16 @@
 {
   "compilerOptions": {
-    "rootDir": "./src",
-    "outDir": "./dist",
-
     "module": "NodeNext",
     "moduleResolution": "NodeNext",
     "target": "ES2022",
-
+    "lib": ["ES2023"],
+    "types": ["node"],
     "esModuleInterop": true,
     "skipLibCheck": true,
-    "strict": true
-  }
+    "strict": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "noEmit": true
+  },
+  "include": ["src", "test", "scripts"]
 }
